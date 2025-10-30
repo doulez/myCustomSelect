@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: gray;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.mySelect {
+    position: relative;
+}
+.mySelect__button {
+    position: relative;
+    padding: 11px 18px;
+    width: 260px;
+    height: 42px;
+    border:none;
+    outline: 1.3px solid rgba(184, 187, 194, 1);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 1);
+    text-align: left;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 3%;
+    cursor: pointer;
+}
+
+.mySelect__button:focus{
+    outline: 1.3px solid rgba(33, 90, 255, 1);
+}
+
+.mySelect__button::after{
+    content: url(./icon/chevron.svg);
+    position: absolute;
+    top: 11px;
+    right: 18px;
+
+    pointer-events: none;
+}
+
+.mySelect__button--active{
+    border-radius: 5px 5px 0px 0px;
+    outline: 1.3px solid rgba(33, 90, 255, 1);
+}
+
+
+.mySelect__button--activeChevron::after {
+    top: 15px;
+    transform: rotate(180deg);
+}
+
+.mySelect__list {
+    display: none;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 0 0 5px 5px;
+    z-index: 1;
+}
+
+.mySelect__item {
+    margin: 0;
+    padding: 0;
+    padding: 12px 24px;
+
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 3%;
+
+    cursor: pointer;
+}
+
+.mySelect__item:hover{
+    background-color: rgba(196, 203, 223, 1);
+}
+
+.mySelect__input--hidden {
+    display: none;
+}
+
+.mySelect__list--visible{
+    display: block;
+}
